@@ -1,0 +1,13 @@
+/* Repository-mandated version indicator, shared by all pages. */
+#app-version {
+  position: fixed;
+  bottom: 8px;
+  left: 8px;
+  z-index: 10000;
+  padding: 1px 5px;
+  border-radius: 2px;
+  color: #ffffff;
+  background: #212931;
+  font: 11px/1.5 Arial, sans-serif;
+  pointer-events: none;
+}

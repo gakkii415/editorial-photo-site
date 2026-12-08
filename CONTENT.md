@@ -48,12 +48,8 @@
 
 ## Project Content Maturity
 
-- Content value / audience / use context:
-- Content types / structure / quality bar:
-- Current maturity / coverage / depth:
-- Core content set / completion criteria:
-- Next target state:
-- Expansion Set:
-- Deferred or rejected areas / reasons:
-- Sources / freshness / maintenance:
-- Durable content decisions:
+- Value: ユーザーが指定した画像との一致を確認できること。
+- Coverage: 背景写真、特集記事、6件の記事カード、フォーム、連絡先、フッターを元テンプレートの順序・文言で再現。
+- Source: 公式配布テンプレートと公式公開デモの写真。ライセンスと帰属表示を保持。
+- Scope: 記事本文・連絡先は参考サイトのサンプルとして維持。実在の連絡先や新しい宣伝文句を追加しない。
+- Expansion Set: なし。今回は公開経路の変更が主目的。

@@ -194,9 +194,25 @@ def githack_task(base, fix):
     print('GITHACK_VERSION=v' + str(version))
 
 
+def secondary_page_versions_task(base, fix):
+    """Keep the version visible and consistent in each shipped HTML page."""
+    expected = read_version(Path(TARGET).read_text(encoding='utf-8'))
+    for name in ('index.html', 'generic.html', 'elements.html'):
+        path = Path(name)
+        text = path.read_text(encoding='utf-8')
+        actual = read_version(text)
+        if fix and actual != expected:
+            text = REGION.sub(lambda _: region(expected), text)
+            path.write_text(text, encoding='utf-8')
+        if read_version(text) != expected:
+            raise ValueError(name + ': version differs from index.html')
+        if 'href="assets/css/version.css"' not in text:
+            raise ValueError(name + ': version display stylesheet is missing')
+
+
 # Each task takes (base_commit, fix). Raise on failure; return only after verification.
 # Add new mandatory tasks here. No new configuration file is necessary.
-TASKS = [('display-version', version_task), ('gas-sharing', gas_share_task), ('githack-preview', githack_task)]
+TASKS = [('display-version', version_task), ('secondary-page-versions', secondary_page_versions_task), ('gas-sharing', gas_share_task), ('githack-preview', githack_task)]
 
 
 def main():

@@ -350,14 +350,10 @@ Yesの場合、装飾を追加する前に、構成、情報階層、コンテ�
 
 ## Project Direction
 
-- Product / users / primary task:
-- Context of use / target devices:
-- Desired impression:
-- Information density / hierarchy:
-- Reference products / source URLs:
-- Selected reference dimensions / what to borrow:
-- What not to copy / avoid:
-- Structural direction:
-- Typography / color / spacing / shape direction:
-- Motion / responsive direction:
-- Durable design decisions:
+- Product / users / primary task: 提供された画面の忠実な再現を、スマートフォンからログインなしで閲覧する。
+- Reference: HTML5 UP Massively。https://html5up.net/uploads/demos/massively/ 。ユーザー提供の画面、元のHTML/CSS、ローカルでレンダリングした画面を確認済み。
+- Observations: 人物写真を全面背景に配置。白い大文字の太い見出しを下部へ寄せる。本文はイタリックのセリフ体。白い記事面と細い罫線でセクションを分ける。モバイルは1列、デスクトップは2列。
+- Direction: 元画像、Source Sans Pro / Merriweather、色・比率・余白を維持。既存のモバイルメニューとスクロール挙動を保持。
+- Scope: ユーザーは再現を明示しているため、一般ルールの「複製しない」「別の構成へ翻訳する」より忠実な再現を優先。iOSのステータスバーとブラウザの操作UIはページに含めない。
+- Hosting: 公開先はGitHub Pages。ChatGPT認証のあるCloudプレビューを完成URLとして使わない。
+- Version: 左下に小さく常時表示し、全ページで同じ番号にする。

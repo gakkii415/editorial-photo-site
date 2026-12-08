@@ -46,11 +46,8 @@
 
 ## Project Feature Maturity
 
-- Product / users / core outcome:
-- Current maturity:
-- Core feature set / completion criteria:
-- Next target state:
-- Expansion Set:
-- Deferred or rejected items / reasons:
-- Important flows / states / data decisions:
-- Durable feature decisions:
+- Core outcome: ログイン不要のURLで参考サイトを閲覧できる静的再現。
+- Core: レスポンシブ表示、モバイルメニュー、下層2ページ、ローカル画像・フォント。
+- Scope: フォームは送信しないデモで、操作時に未送信であることを伝える。元テンプレートのプレースホルダーリンクは維持。
+- Deferred: 実メール送信、CMS、実記事の追加は今回の再現・公開依頼に含めない。
+- Durable decision: GitHub Pagesのリポジトリパス配下で動く相対パスを使用する。
